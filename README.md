@@ -8,9 +8,9 @@ Created by **Malik Bilal**.
 
 ## Screenshots
 
-| Lock screen wallpaper | Home screen wallpaper | Depth panel |
+| Depthare editor | Depthare editor | Depthare editor |
 | :---: | :---: | :---: |
-| ![Lock screen wallpaper](lock-screen.jpg) | ![Home screen wallpaper](home-screen.jpg) | ![Depth panel](depth-panel.jpg) |
+| ![Depthare screenshot 1](Screenshot_20261227-141013.Depthare.png) | ![Depthare screenshot 2](Screenshot_20261227-141020.Depthare.png) | ![Depthare screenshot 3](Screenshot_20261227-141027.Depthare.png) |
 
 ## Features
 
